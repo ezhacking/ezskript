@@ -1,4 +1,4 @@
-# ezskript
-### my skripts made in minecraft skript
+# ezkysen
+### a 26.3 fabric mod made for client side scripting.
 
-> yeah i made this because i want to and uh i want to share my skripts yeah
+> yeah this language is based on the minecraft plugin skript
